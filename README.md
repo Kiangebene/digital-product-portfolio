@@ -67,10 +67,11 @@ All people, companies and figures shown in the demos are sample data.
 
 ### DS Studio
 
-- **Technologies:** React, Three.js, Motion, with a demo server in Node.js and SQLite.
-- **Implemented in the demo:** gallery of 17 works, print and frame selection, wall preview, four languages.
-- **Simulated:** accounts, purchases and bookings.
-- **Limitations:** no payment or delivery. No automated test results are available.
+- **Technologies:** React, Three.js, Motion, with a local server in Node.js 24 and SQLite.
+- **Implemented:** gallery of 17 works, print, paper and frame selection with price calculation, wall preview, four languages (PT, ES, FR, EN), client accounts, private galleries, a calendar and a management area.
+- **Simulated:** purchases, bookings and delivery. All contact details are examples.
+- **Limitations:** no payment or email service is connected, and the CRM connection is switched off. It runs locally and has had no security audit. Photo rights and legal texts still need to be confirmed before any launch.
+- **Tests:** see [Test results](#test-results).
 
 ### WOON GROUP
 
@@ -115,6 +116,7 @@ Run on 15 December 2026 by an AI agent (Claude) on local copies of the private r
 | --- | --- | --- | --- | --- |
 | WOON Family Health | 0.10.3 | `eff67bf` | 22 unit tests and 25 browser tests passed | Test files and earlier test logs, in the private repository |
 | LuxGrowth AI | 1.0.0 | `1bfa41a` | 2,333 automated tests passed, 158 skipped, none failed | Test files, in the private repository |
+| DS Studio | 5.2 | `af6e123` | 21 automated tests passed, none failed. Build completed. Account creation, simulated purchase and order management also checked in a browser | Test files and validation record, in the private repository |
 | WOON GROUP | Static website | `d424c52` | Build completed: 96 pages in 8 languages. This is a build check, not a test suite | Build script, in the private repository |
 
 Passing tests do not certify security, accessibility or readiness for production.
