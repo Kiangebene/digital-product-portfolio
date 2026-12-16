@@ -4,6 +4,8 @@
 
 A documentation-only showcase of selected digital product projects, concepts and prototypes. Inclusion does not imply a production deployment, paid client, independently verified test result or complete implementation.
 
+**[View the live portfolio](https://kiangebene.pages.dev/)** · French, English, Portuguese and German.
+
 ## Featured projects
 
 | Project | Product focus |
@@ -66,6 +68,8 @@ All people, companies and figures shown in the demos are sample data.
 - **Tests:** see [Test results](#test-results).
 
 ### DS Studio
+
+**Public presentation:** a case study in the live portfolio, not an interactive demo. The cover is an illustration; the original photography and demo videos are not published in the portfolio.
 
 - **Technologies:** React, Three.js, Motion, with a local server in Node.js 24 and SQLite.
 - **Implemented:** gallery of 17 works, print, paper and frame selection with price calculation, wall preview, four languages (PT, ES, FR, EN), client accounts, private galleries, a calendar and a management area.
